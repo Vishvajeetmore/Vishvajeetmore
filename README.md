@@ -94,8 +94,8 @@ A machine-learning project exploring stress-level prediction using models includ
 I'm interested in **software engineering internships**, collaborative projects, and opportunities involving backend systems, AI/ML, and applied engineering.
 
 - GitHub: [@Vishvajeetmore](https://github.com/Vishvajeetmore)
-- LinkedIn: **Add your LinkedIn profile URL**
-- Email: **Add your preferred professional email**
+- LinkedIn: https://www.linkedin.com/in/vishvajeet-more-80564b320
+- Email: vishvajeetmore2024@gmail.com
 
 ---
 
