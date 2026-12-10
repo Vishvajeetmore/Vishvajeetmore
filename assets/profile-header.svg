@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Vishvajeet More — developer portfolio</title>
+  <desc id="desc">Animated blue and purple gradient with green terminal accents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10172A"><animate attributeName="stop-color" values="#10172A;#172554;#241447;#10172A" dur="12s" repeatCount="indefinite" /></stop>
+      <stop offset="55%" stop-color="#1D3557"><animate attributeName="stop-color" values="#1D3557;#312E81;#1E3A5F;#1D3557" dur="12s" repeatCount="indefinite" /></stop>
+      <stop offset="100%" stop-color="#453078"><animate attributeName="stop-color" values="#453078;#1E40AF;#5B2A86;#453078" dur="12s" repeatCount="indefinite" /></stop>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#79F2B0" stop-opacity="0.04" />
+      <stop offset="0.5" stop-color="#79F2B0" stop-opacity="0.48" />
+      <stop offset="1" stop-color="#79F2B0" stop-opacity="0.04" />
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)" />
+  <path d="M0 245 C180 195 260 290 440 235 S760 170 910 225 S1080 270 1200 205" fill="none" stroke="url(#line)" stroke-width="2" />
+  <path d="M0 266 C180 216 260 311 440 256 S760 191 910 246 S1080 291 1200 226" fill="none" stroke="url(#line)" stroke-width="1" opacity=".55" />
+  <g opacity=".42" stroke="#9CB5FF" fill="none">
+    <path d="M890 50h100v36h64"/><path d="M1000 50h78v56h76"/><path d="M930 250h90v-40h90"/>
+    <circle cx="890" cy="50" r="4" fill="#79F2B0"/><circle cx="1160" cy="106" r="4" fill="#79F2B0"/><circle cx="1110" cy="210" r="4" fill="#79F2B0"/>
+  </g>
+  <rect x="72" y="55" width="45" height="4" rx="2" fill="#79F2B0" filter="url(#glow)" />
+  <text x="72" y="111" fill="#79F2B0" font-family="Consolas, 'Courier New', monospace" font-size="18">$ whoami</text>
+  <text x="68" y="178" fill="#F0F6FC" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700">Vishvajeet More</text>
+  <text x="72" y="218" fill="#C9D1D9" font-family="Segoe UI, Arial, sans-serif" font-size="20">Software · AI/ML · Systems · Autonomous Engineering</text>
+  <rect x="72" y="246" width="9" height="20" rx="2" fill="#79F2B0" filter="url(#glow)">
+    <animate attributeName="opacity" values="1;0.15;1" dur="1.15s" repeatCount="indefinite" />
+  </rect>
+</svg>
+
