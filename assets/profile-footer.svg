@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-labelledby="title desc">
+  <title id="title">Terminal footer</title>
+  <desc id="desc">Build, Measure, Learn, Repeat.</desc>
+  <defs><linearGradient id="edge" x1="0" x2="1"><stop stop-color="#58A6FF"/><stop offset=".55" stop-color="#8957E5"/><stop offset="1" stop-color="#79F2B0"/></linearGradient></defs>
+  <rect x="2" y="2" width="1196" height="128" rx="18" fill="#0D1117" stroke="#30363D" stroke-width="2" />
+  <path d="M20 3h1160" stroke="url(#edge)" stroke-width="3" />
+  <circle cx="32" cy="25" r="5" fill="#FF5F57"/><circle cx="51" cy="25" r="5" fill="#FEBC2E"/><circle cx="70" cy="25" r="5" fill="#28C840"/>
+  <text x="98" y="31" fill="#8B949E" font-family="Consolas, 'Courier New', monospace" font-size="14">~/vishvajeet — zsh</text>
+  <text x="54" y="77" fill="#79F2B0" font-family="Consolas, 'Courier New', monospace" font-size="19">$</text>
+  <text x="80" y="77" fill="#F0F6FC" font-family="Consolas, 'Courier New', monospace" font-size="19">Build · Measure · Learn · Repeat</text>
+  <rect x="438" y="59" width="9" height="23" rx="1" fill="#79F2B0"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" /></rect>
+  <text x="54" y="108" fill="#8B949E" font-family="Consolas, 'Courier New', monospace" font-size="13">exit status: 0</text>
+</svg>
+
