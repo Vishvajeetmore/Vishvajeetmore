@@ -166,9 +166,6 @@ I'm interested in software engineering internships and collaborative projects in
 
 - GitHub: [@Vishvajeetmore](https://github.com/Vishvajeetmore)
 - LinkedIn: [vishvajeet-more](https://www.linkedin.com/in/vishvajeet-more-80564b320)
-- LeetCode: *Add your LeetCode profile URL*
-- Codeforces: *Add your Codeforces profile URL*
-- CodeChef: *Add your CodeChef profile URL*
 - Email: [vishvajeetmore2024@gmail.com](mailto:vishvajeetmore2024@gmail.com)
 
 <div align="center">
