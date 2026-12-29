@@ -47,7 +47,7 @@ I enjoy taking a problem from design to implementation, integrating its componen
     <td><strong>CodeChef contest</strong><br />Achieved <strong>rank 391</strong> in one contest.</td>
   </tr>
   <tr>
-    <td><strong>Competitive programming</strong><br />3★ CodeChef · Pupil on Codeforces · LeetCode rating 1583</td>
+    <td><strong>Competitive programming</strong><br />See live profiles below for current standings</td>
     <td><strong>Research &amp; innovation</strong><br />Co-authored a research manuscript and contributed to a project for which a provisional patent application was filed.</td>
   </tr>
 </table>
@@ -56,16 +56,16 @@ I enjoy taking a problem from design to implementation, integrating its componen
 
 ## <code>./competitive-programming</code>
 
-<table>
-  <tr>
-    <td align="center"><strong>LeetCode</strong><br /><img alt="LeetCode rating 1583" src="https://img.shields.io/badge/Rating-1583-8957E5?style=for-the-badge&logo=leetcode&logoColor=white" /><br />377 problems solved</td>
-    <td align="center"><strong>CodeChef</strong><br /><img alt="CodeChef 3 star" src="https://img.shields.io/badge/Rating-3%E2%98%85-238636?style=for-the-badge&logo=codechef&logoColor=white" /><br />250+ problems solved</td>
-    <td align="center"><strong>Codeforces</strong><br /><img alt="Codeforces Pupil" src="https://img.shields.io/badge/Rank-Pupil-1F6FEB?style=for-the-badge&logo=codeforces&logoColor=white" /><br />130 problems solved</td>
-  </tr>
-</table>
+<div align="center">
 
-- Maintained daily LeetCode practice for **four consecutive months**.
-- Regularly practise problem-solving, data structures, algorithms, and contest-style questions.
+<a href="https://leetcode.com/u/Vishv_846/"><img src="https://leetcard.jacoblin.cool/Vishv_846?theme=dark&ext=contest" alt="Live LeetCode profile and contest statistics for Vishv_846" height="190" /></a>
+<a href="https://codeforces.com/profile/ninja__coder"><img src="https://codeforces-readme-stats.vercel.app/api/card?username=ninja__coder" alt="Live Codeforces rating and statistics for ninja__coder" height="190" /></a>
+
+</div>
+
+**CodeChef:** [crazy_coder876](https://www.codechef.com/users/crazy_coder876) · **LeetCode:** [Vishv_846](https://leetcode.com/u/Vishv_846/) · **Codeforces:** [ninja__coder](https://codeforces.com/profile/ninja__coder/)
+
+Maintained daily LeetCode practice for **four consecutive months**. I regularly practise problem-solving, data structures, algorithms, and contest-style questions.
 
 ## <code>./featured-projects</code>
 
