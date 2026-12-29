@@ -58,23 +58,56 @@ I enjoy taking a problem from design to implementation, integrating its componen
 
 <div align="center">
 
-<a href="https://leetcode.com/u/Vishv_846/"><img src="https://leetcard.jacoblin.cool/Vishv_846?theme=dark&ext=contest" alt="Live LeetCode profile and contest statistics for Vishv_846" height="190" /></a>
-<a href="https://codeforces.com/profile/ninja__coder"><img src="https://codeforces-readme-stats.vercel.app/api/card?username=ninja__coder" alt="Live Codeforces rating and statistics for ninja__coder" height="190" /></a>
+[![LeetCode rating 1672](https://img.shields.io/badge/LeetCode-1672-8957E5?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Vishv_846/)
+[![CodeChef 3 stars](https://img.shields.io/badge/CodeChef-3%E2%98%85-238636?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/crazy_coder876)
+[![Codeforces Pupil](https://img.shields.io/badge/Codeforces-Pupil-1F6FEB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/ninja__coder)
 
 </div>
 
-**CodeChef:** [crazy_coder876](https://www.codechef.com/users/crazy_coder876) · **LeetCode:** [Vishv_846](https://leetcode.com/u/Vishv_846/) · **Codeforces:** [ninja__coder](https://codeforces.com/profile/ninja__coder/)
-
-Maintained daily LeetCode practice for **four consecutive months**. I regularly practise problem-solving, data structures, algorithms, and contest-style questions.
-
 ## <code>./featured-projects</code>
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**KnowForge AI**](https://github.com/Vishvajeetmore/knowforge-ai) | Local evidence-grounded knowledge assistant. Compares dense, BM25, hybrid, and reranked retrieval and shows source passages. Retrieval demo verified on a synthetic corpus; full V1 sign-off remains pending. | React · TypeScript · FastAPI · PostgreSQL/pgvector |
-| [**Twiggy Genie**](https://github.com/Vishvajeetmore/twiggy-genie) · [Live demo](https://twiggy-genie-qzoc.onrender.com/) | Competition prototype for simulated food ordering through an authenticated MCP server and web app. Orders do not charge money or arrange delivery. | React · TypeScript · FastAPI · PostgreSQL · MCP |
-| **Sentinel-AI** | Explainable Layer-7 DoS detection. Contributed to model calibration and sandbox/integration modules in a five-member team. | Python · XGBoost · SHAP · dpkt · Docker Compose |
-| [**AI Shopping Assistant**](https://github.com/Vishvajeetmore/AI-Shopping-Assistant) | Multimodal shopping assistant with a web frontend and Python backend. | React · FastAPI · LangChain · Python |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/Vishvajeetmore/knowforge-ai">KnowForge AI</a></h3>
+      <strong>Evidence-grounded knowledge assistant</strong><br /><br />
+      Compare dense, BM25, hybrid, and reranked retrieval, then inspect the source passages behind answers. The retrieval demo was verified on a synthetic corpus; full V1 sign-off remains pending.<br /><br />
+      <img alt="React" src="https://img.shields.io/badge/React-149ECA?style=flat&logo=react&logoColor=white" />
+      <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+      <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
+      <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL%20%2F%20pgvector-4169E1?style=flat&logo=postgresql&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🍽️ <a href="https://github.com/Vishvajeetmore/twiggy-genie">Twiggy Genie</a></h3>
+      <strong>Competition prototype · <a href="https://twiggy-genie-qzoc.onrender.com/">Live demo</a></strong><br /><br />
+      Simulated food ordering through an authenticated MCP server and web app. Orders do not charge money or arrange delivery.<br /><br />
+      <img alt="React" src="https://img.shields.io/badge/React-149ECA?style=flat&logo=react&logoColor=white" />
+      <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+      <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
+      <img alt="MCP" src="https://img.shields.io/badge/MCP-8957E5?style=flat" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ Sentinel-AI</h3>
+      <strong>Explainable Layer-7 DoS Defender</strong><br /><br />
+      Explainable application-layer DoS detection. Contributed to model calibration and sandbox/integration modules in a five-member team.<br /><br />
+      <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+      <img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-166A3B?style=flat" />
+      <img alt="SHAP" src="https://img.shields.io/badge/SHAP-6F42C1?style=flat" />
+      <img alt="Docker Compose" src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat&logo=docker&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 <a href="https://github.com/Vishvajeetmore/AI-Shopping-Assistant">AI Shopping Assistant</a></h3>
+      <strong>Multimodal shopping assistant</strong><br /><br />
+      A shopping assistant built with a web frontend and Python backend.<br /><br />
+      <img alt="React" src="https://img.shields.io/badge/React-149ECA?style=flat&logo=react&logoColor=white" />
+      <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
+      <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat" />
+      <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+    </td>
+  </tr>
+</table>
 
 <details>
 <summary><strong>Other work and research</strong></summary>
