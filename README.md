@@ -20,8 +20,8 @@ $ whoami
 Vishvajeet More — Computer Science & Engineering, IIITDM Jabalpur
 
 $ cat focus.txt
-Backend engineering · AI / Machine Learning · Computer systems & networks
-Autonomous systems · Competitive programming
+Backend development · AI / Machine Learning · Full-stack applications
+Computer vision · Competitive programming
 
 $ cat status.txt
 Building, learning, testing, and iterating.
