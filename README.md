@@ -4,7 +4,7 @@
 
 ### CSE Undergraduate · IIITDM Jabalpur · 2024–2028
 
-**Software · AI/ML · Systems · Backend **
+**Backend · AI/ML · Full-stack development**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Vishvajeetmore-0D1117?style=flat&logo=github&logoColor=79F2B0)](https://github.com/Vishvajeetmore)
 [![Profile views](https://komarev.com/ghpvc/?username=Vishvajeetmore&style=flat&color=238636&label=PROFILE+VIEWS)](https://github.com/Vishvajeetmore)
@@ -27,7 +27,7 @@ $ cat status.txt
 Building, learning, testing, and iterating.
 ```
 
-I'm a Computer Science undergraduate interested in engineering reliable software and intelligent systems. My work spans explainable network security, autonomous vision-guided systems, IoT prototypes, and full-stack applications.
+I'm a Computer Science undergraduate building backend, AI/ML, and full-stack applications. My work includes explainable network security, computer vision, IoT prototypes, and web apps.
 
 I enjoy taking a problem from design to implementation, integrating its components, and validating the result with experiments rather than relying only on claims.
 
@@ -69,60 +69,21 @@ I enjoy taking a problem from design to implementation, integrating its componen
 
 ## <code>./featured-projects</code>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛡️ Sentinel-AI</h3>
-      <strong>Explainable Layer-7 DoS Defender</strong><br /><br />
-      An explainable network-security pipeline designed to detect application-layer denial-of-service traffic and make its decisions understandable.<br /><br />
-      Worked in a five-member team on model calibration and sandbox/integration modules. Focus areas: traffic-feature processing, explainability, and response integration.<br /><br />
-      <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-      <img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-166A3B?style=flat" />
-      <img alt="SHAP" src="https://img.shields.io/badge/SHAP-6F42C1?style=flat" />
-      <img alt="dpkt" src="https://img.shields.io/badge/dpkt-30363D?style=flat" />
-      <img alt="Docker Compose" src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat&logo=docker&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🚁 Autonomous Vision-Guided Counter-UAS Interceptor</h3>
-      A simulation-based autonomous tracking and interception system combining computer vision, state estimation, and control.<br /><br />
-      Integrated <strong>YOLOv8</strong> with an <strong>8-state Kalman filter</strong> and a <strong>20 Hz</strong> control loop. Reported <strong>85.2% engagement success (23/27 trials)</strong> in simulation. Co-authored a research manuscript; a provisional patent application was filed for the project.<br /><br />
-      <img alt="YOLOv8" src="https://img.shields.io/badge/YOLOv8-7A3FF2?style=flat" />
-      <img alt="Computer Vision" src="https://img.shields.io/badge/Computer%20Vision-1F6FEB?style=flat" />
-      <img alt="Kalman Filter" src="https://img.shields.io/badge/Kalman%20Filter-238636?style=flat" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛢️ FrySense</h3>
-      <strong>Smart Cooking-Oil Monitoring</strong><br /><br />
-      An IoT prototype for monitoring cooking-oil usage, recording quantity/level information, and supporting oil-quality research.<br /><br />
-      Hardware: ESP32-WROOM-32E, FDC1004 capacitive sensing, stainless-steel sensing strips. Software: Python, FastAPI, React, and database-backed records/dashboard. Working on calibration and validation against reference measurements; TPM estimation is treated as experimental until validated.<br /><br />
-      <img alt="ESP32" src="https://img.shields.io/badge/ESP32-E7352C?style=flat" />
-      <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-      <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
-      <img alt="React" src="https://img.shields.io/badge/React-149ECA?style=flat&logo=react&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/Vishvajeetmore/AI-Shopping-Assistant">AI Shopping Assistant</a></h3>
-      A multimodal AI shopping assistant built with a web frontend and Python backend.<br /><br />
-      <img alt="React" src="https://img.shields.io/badge/React-149ECA?style=flat&logo=react&logoColor=white" />
-      <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
-      <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat" />
-      <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📈 <a href="https://github.com/Vishvajeetmore/SOM-project-1--Stress_Level_Detector">Stress Level Detector</a></h3>
-      A machine-learning project exploring stress-level prediction. Experimented with Logistic Regression, Random Forest, and XGBoost.<br /><br />
-      <img alt="Machine Learning" src="https://img.shields.io/badge/Machine%20Learning-8957E5?style=flat" />
-      <img alt="Logistic Regression" src="https://img.shields.io/badge/Logistic%20Regression-1F6FEB?style=flat" />
-      <img alt="Random Forest" src="https://img.shields.io/badge/Random%20Forest-238636?style=flat" />
-      <img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-166A3B?style=flat" />
-    </td>
-    <td width="50%" valign="top">&nbsp;</td>
-  </tr>
-</table>
+| Project | What it does | Stack |
+|---|---|---|
+| [**KnowForge AI**](https://github.com/Vishvajeetmore/knowforge-ai) | Local evidence-grounded knowledge assistant. Compares dense, BM25, hybrid, and reranked retrieval and shows source passages. Retrieval demo verified on a synthetic corpus; full V1 sign-off remains pending. | React · TypeScript · FastAPI · PostgreSQL/pgvector |
+| [**Twiggy Genie**](https://github.com/Vishvajeetmore/twiggy-genie) · [Live demo](https://twiggy-genie-qzoc.onrender.com/) | Competition prototype for simulated food ordering through an authenticated MCP server and web app. Orders do not charge money or arrange delivery. | React · TypeScript · FastAPI · PostgreSQL · MCP |
+| **Sentinel-AI** | Explainable Layer-7 DoS detection. Contributed to model calibration and sandbox/integration modules in a five-member team. | Python · XGBoost · SHAP · dpkt · Docker Compose |
+| [**AI Shopping Assistant**](https://github.com/Vishvajeetmore/AI-Shopping-Assistant) | Multimodal shopping assistant with a web frontend and Python backend. | React · FastAPI · LangChain · Python |
+
+<details>
+<summary><strong>Other work and research</strong></summary>
+
+- **Autonomous Vision-Guided Counter-UAS Interceptor:** Simulation-based tracking and interception. Integrated YOLOv8, an 8-state Kalman filter, and a 20 Hz control loop; reported 85.2% engagement success (23/27 simulation trials). Co-authored a manuscript; a provisional patent application was filed.
+- **FrySense:** Cooking-oil monitoring prototype using ESP32-WROOM-32E, FDC1004 capacitive sensing, stainless-steel strips, Python, FastAPI, React, and a database-backed dashboard. Calibration and reference validation are ongoing; TPM estimation remains experimental.
+- [**Stress Level Detector**](https://github.com/Vishvajeetmore/SOM-project-1--Stress_Level_Detector): Explores stress-level prediction with Logistic Regression, Random Forest, and XGBoost.
+
+</details>
 
 ## <code>./toolbox</code>
 
