@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-header.svg" width="100%" alt="Animated gradient banner introducing Vishvajeet More" />
-
-### CSE Undergraduate · IIITDM Jabalpur · 2024–2028
-
-**Backend · AI/ML · Full-stack development**
+<img src="assets/profile-header.svg" width="100%" alt="Vishvajeet More portfolio header over a sunset mountain landscape" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-Vishvajeetmore-0D1117?style=flat&logo=github&logoColor=79F2B0)](https://github.com/Vishvajeetmore)
 [![Profile views](https://komarev.com/ghpvc/?username=Vishvajeetmore&style=flat&color=238636&label=PROFILE+VIEWS)](https://github.com/Vishvajeetmore)
